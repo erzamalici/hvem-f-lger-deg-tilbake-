@@ -1,9 +1,12 @@
-<h2> Hvem følger deg tilbake? <h2/>
+<h2> Hvem følger deg tilbake? </h2>
+
+<p>
 Et lite Python‑script som analyserer Instagram‑dataene dine og finner ut hvem du følger som ikke følger deg tilbake.
 
 Prosjektet bruker de offisielle datafilene du får når du laster ned Instagram‑informasjonen din via “Download Your Information”.
+</p>
 
-Funksjoner
+<h1>Funksjoner</h1>
 Leser following.json og followers_1.json fra Instagram‑eksporten
 
 Støtter begge formatene Instagram bruker (både relationships_following og string_list_data)
@@ -12,18 +15,19 @@ Finner alle brukere du følger som ikke følger deg tilbake
 
 Viser resultatet i terminalen
 
-📁 Struktur
+<h2>📁 Struktur</h2>
 Code
 /VScode
 │
 ├── instagram.py      # Hovedscriptet
 ├── .gitignore        # Ignorerer alle JSON/ZIP-filer med persondata
 └── README.md         # Denne filen
-Personvern
+
+<h2>Personvern</h2>
 Dette prosjektet er laget for å kjøres lokalt.
 Følger‑dataene dine ligger i Instagram‑eksporten og blir aldri lastet opp til GitHub.
 
-Hvordan bruke scriptet
+<h2>Hvordan bruke scriptet</h2>
 Last ned Instagram‑dataene dine fra:
 Innstillinger --> Kontosenter --> eksporter informasjonen din --> opprett eksport
 her velger du din instagram konto --> eksporter til enhet --> tilpass informasjon --> her velger du kun følgere og følger 
@@ -44,9 +48,9 @@ Oppdater filstiene i instagram.py:
 python
 following_path = Path(r"C:\sti\til\following.json")
 followers_path = Path(r"C:\sti\til\followers_1.json")
+
 Kjør scriptet:
 
-Code
 python instagram.py
 
 
