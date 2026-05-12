@@ -23,10 +23,6 @@ Code
 ├── .gitignore        # Ignorerer alle JSON/ZIP-filer med persondata
 └── README.md         # Denne filen
 
-<h2>Personvern</h2>
-Dette prosjektet er laget for å kjøres lokalt.
-Følger‑dataene dine ligger i Instagram‑eksporten og blir aldri lastet opp til GitHub.
-
 <h2>Hvordan bruke scriptet</h2>
 Last ned Instagram‑dataene dine fra:
 Innstillinger --> Kontosenter --> eksporter informasjonen din --> opprett eksport
